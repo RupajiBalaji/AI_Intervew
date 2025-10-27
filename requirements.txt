@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+speechrecognition
+gtts
+PyPDF2
+python-docx
+matplotlib
+plotly
+reportlab
+fpdf
+pandas
